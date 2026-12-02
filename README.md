@@ -27,13 +27,13 @@ I also design **LLM knowledge agents** that retrieve information across project 
 
 ## Projects
 
-### Lifevyn Health
+### [Lifevyn Health](https://www.lifevyn.com/)
 
-Co-founder.
+I co-founded Lifevyn Health, a digital healthcare platform for people in India. It brings online doctor consultations, doctor-issued medical certificates with QR verification, and AI-powered health guidance into one place.
 
 ### [Nyaya Legal Bot](https://github.com/coderlifevyn/NyayaBot)
 
-A multilingual LLM application for exploring Indian legal information and asking questions about documents.
+An AI legal information assistant for India. It supports questions in multiple Indian languages, text and voice interaction, and document uploads for follow-up questions about the material.
 
 ### [PoreGeneration](https://github.com/coderlifevyn/PoreGeneration)
 
