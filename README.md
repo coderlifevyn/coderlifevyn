@@ -8,9 +8,17 @@
   <a href="#publications">Publications</a>
 </p>
 
-I’m **Mohd Zubair Akhtar**. My PhD research combines CAD automation, simulation, and machine learning to generate editable engineering designs and estimate their performance before running detailed simulations.
+I’m a PhD researcher at Volkswagen Group Components, where I develop **generative AI methods for power electronics design**. I work across CAD, physics-based simulation, and machine learning, with a focus on DC-link busbars, power modules, and traction inverters.
 
-`Engineering requirements` → `Editable CAD` → `Surrogate prediction` → `Simulation verification`
+### What I work with
+
+- **CAD and geometry** — Python, CadQuery, parametric assemblies, STEP, point clouds, and signed distance fields
+- **AI and optimization** — PyTorch, conditional generative models, surrogate modeling, and multi-objective design optimization
+- **Simulation and power electronics** — CST for broadband parasitic extraction, ANSYS for thermomechanical FEA, and data-driven solder-joint lifetime prediction
+
+### What I’m building
+
+I’m building workflows that turn electrical and packaging requirements into **editable 3D CAD candidates**. Generative models explore geometry variations, surrogate models estimate electrical performance, and physics-based simulations verify selected designs. My current work focuses on DC-link busbars and extends to component placement, interconnect routing, and packaging in power-module assemblies.
 
 ## Projects
 
