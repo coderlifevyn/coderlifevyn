@@ -10,17 +10,30 @@
 
 I’m a PhD researcher at Volkswagen Group Components, where I develop **generative AI methods for power electronics design**. I work across CAD, physics-based simulation, and machine learning, with a focus on DC-link busbars, power modules, and traction inverters.
 
+I’m also a **co-founder of Lifevyn Health** and I build LLM applications, including **[Nyaya Legal Bot](https://github.com/coderlifevyn/NyayaBot)** for multilingual access to Indian legal information.
+
 ### What I work with
 
 - **CAD and geometry** — Python, CadQuery, parametric assemblies, STEP, point clouds, and signed distance fields
 - **AI and optimization** — PyTorch, conditional generative models, surrogate modeling, and multi-objective design optimization
 - **Simulation and power electronics** — CST for broadband parasitic extraction, ANSYS for thermomechanical FEA, and data-driven solder-joint lifetime prediction
+- **LLMs and knowledge agents** — retrieval-augmented generation (RAG), knowledge graphs, memory, and tool-connected workflows
 
 ### What I’m building
 
 I’m building workflows that turn electrical and packaging requirements into **editable 3D CAD candidates**. Generative models explore geometry variations, surrogate models estimate electrical performance, and physics-based simulations verify selected designs. My current work focuses on DC-link busbars and extends to component placement, interconnect routing, and packaging in power-module assemblies.
 
+I also design **LLM knowledge agents** that retrieve information across project documentation and engineering tools, connect related context, and help users trace answers to their sources. I explore agent workflows for coordinating tasks such as information retrieval, simulation, and review.
+
 ## Projects
+
+### Lifevyn Health
+
+Co-founder.
+
+### [Nyaya Legal Bot](https://github.com/coderlifevyn/NyayaBot)
+
+A multilingual LLM application for exploring Indian legal information and asking questions about documents.
 
 ### [PoreGeneration](https://github.com/coderlifevyn/PoreGeneration)
 
