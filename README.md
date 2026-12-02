@@ -1,11 +1,41 @@
-# Mohd Zubair Akhtar
+<p align="center">
+  <img src="./hero.svg" width="1040" alt="Mohd Zubair Akhtar — AI for engineering design. Editable CAD, simulation, and surrogate modeling.">
+</p>
 
-I build Python tools for CAD automation and use simulation and machine learning to study engineering designs.
+<p align="center">
+  <a href="#projects">Projects</a> ·
+  <a href="#open-source">Open source</a> ·
+  <a href="#publications">Publications</a>
+</p>
 
-My PhD research focuses on generating editable CAD from engineering requirements and using surrogate models to estimate performance before running detailed simulations.
+I’m **Mohd Zubair Akhtar**. My PhD research combines CAD automation, simulation, and machine learning to generate editable engineering designs and estimate their performance before running detailed simulations.
 
-## Projects and contributions
+`Engineering requirements` → `Editable CAD` → `Surrogate prediction` → `Simulation verification`
 
-- [PoreGeneration](https://github.com/coderlifevyn/PoreGeneration) — Generate cubic specimens with spherical or ellipsoidal pores in FreeCAD. The notebook exports STEP and STL models and renders cross-sections for inspection.
-- [meshio pull request #1589](https://github.com/nschloe/meshio/pull/1589) — Proposed a fix for scrambled node coordinates and connectivity when reading SALOME MED meshes, with regression tests.
-- [3D-PointCloud](https://github.com/coderlifevyn/3D-PointCloud) — A reference collection of point-cloud papers and datasets covering processing and reconstruction.
+## Projects
+
+### [PoreGeneration](https://github.com/coderlifevyn/PoreGeneration)
+
+A FreeCAD workflow for generating cubic specimens with spherical or ellipsoidal pores. It exports STEP and STL geometry and generates cross-section images for inspection.
+
+[Open the code and notebook](https://github.com/coderlifevyn/PoreGeneration) · [Browse point-cloud papers and datasets](https://github.com/coderlifevyn/3D-PointCloud)
+
+## Open source
+
+| Project | Contribution |
+| :-- | :-- |
+| **meshio** | [PR #1589](https://github.com/nschloe/meshio/pull/1589) proposes a fix for scrambled SALOME MED coordinates and connectivity, backed by regression tests. |
+| **OpenCascade** | [Issue #1841](https://github.com/Open-Cascade-SAS/OCCT/issues/1841) documents a STEP round-trip that drops a spherical protrusion, with a standalone reproducer and numerical checks. |
+
+## Publications
+
+| Year | Work | Venue and role |
+| :-- | :-- | :-- |
+| 2026 | AI-Driven Framework for Frequency-Dependent ESL and ESR Estimation of DC-Link Capacitor in Inverter Applications | *Microelectronic Engineering*, journal submission · First author |
+| 2026 | [Comparison of Different Input Data for the Prediction of LED Solder Joints Using Artificial Neural Networks](https://doi.org/10.1109/TDMR.2025.3633876) | *IEEE Transactions on Device and Materials Reliability* · Second author |
+| 2026 | [Quantitative Kernel estimation from traffic signs using slanted edge spatial frequency response as a sharpness metric](https://doi.org/10.1038/s41598-026-40556-w) | *Scientific Reports* · Second author |
+| 2025 | [AI-driven point cloud framework for predicting solder joint reliability using 3D FEA data](https://doi.org/10.1038/s41598-025-06902-0) | *Scientific Reports* · First author |
+| 2025 | [Solder joint lifetime model using AI framework operating on FEA data](https://doi.org/10.1016/j.engfailanal.2024.109032) | *Engineering Failure Analysis* · First author |
+| 2024 | [Fully Connected Neural Network (FCNN) Based Validation Framework for FEA Post Processing to Improve SAC Solder Reliability Analysis](https://doi.org/10.1109/ESTC60143.2024.10712023) | First author |
+| 2024 | [Using μ-RAMAN Spectroscopy to Inspect Sintered Interconnects](https://doi.org/10.1109/ESTC60143.2024.10712149) | Second author |
+| 2024 | [LEDs Lifetime Prediction Modeling: Thermomechanical Simulation for SAC305 and SAC105](https://doi.org/10.1109/EuroSimE60745.2024.10491530) | First author |
